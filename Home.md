@@ -1,1 +1,1 @@
-Welcome to the Corsace wiki!
+Test!
